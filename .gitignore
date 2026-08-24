@@ -1,0 +1,14 @@
+# Python / Django (backend)
+__pycache__/
+*.pyc
+media/
+*.sqlite3
+.env
+
+# Node / Vue (frontend)
+node_modules/
+dist/
+
+# Editor
+.vscode/
+.idea/
